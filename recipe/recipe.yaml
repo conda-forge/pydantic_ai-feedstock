@@ -25,7 +25,7 @@ source:
     target_directory: pydantic-ai-harness/
 
 build:
-  number: 0
+  number: 1
 
 outputs:
   - package:
@@ -88,6 +88,8 @@ outputs:
         - opentelemetry-api >=1.28.0
         - typing-inspection >=0.4.0
         - genai-prices >=0.1.5
+      run_constraints:
+        - google-genai >=2.34.0,<3
 
     tests:
       - python:
