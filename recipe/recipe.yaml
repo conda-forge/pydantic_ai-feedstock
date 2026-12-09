@@ -25,7 +25,7 @@ source:
     target_directory: pydantic-ai-harness/
 
 build:
-  number: 0
+  number: 1
 
 outputs:
   - package:
@@ -84,10 +84,10 @@ outputs:
         - httpx2 >=2.7
         - pydantic >=2.12
         - pydantic-graph =${{ version }}
-        - exceptiongroup >=1.2.2
         - opentelemetry-api >=1.28.0
         - typing-inspection >=0.4.0
-        - genai-prices >=0.1.5
+        - genai-prices >=0.2.4
+        - truststore >=0.10.5
       run_constraints:
         - google-genai >=2.34.0,<3
 
@@ -156,6 +156,7 @@ outputs:
         - pydantic >=2.12
         - pydantic-ai-slim =${{ version }}
         - anyio >=4.7.0
+        - opentelemetry-api >=1.37.0
         - pyyaml >=6.0.2
 
     tests:
@@ -188,8 +189,7 @@ outputs:
       run:
         - python >=${{ python_min }}
         - genai-prices >=0.0.71
-        - httpx >=0.28.1
-        - json-repair >=0.58.0
+        - httpx2 >=2.7
         - pydantic-ai-slim =${{ version }}
 
     tests:
