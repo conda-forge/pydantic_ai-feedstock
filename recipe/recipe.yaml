@@ -1,5 +1,5 @@
 context:
-  version: "2.82.0"
+  version: "2.83.0"
   # pydantic-ai-harness is versioned 0.<minor>.<patch> of pydantic-ai
   harness_version: 0.${{ (version | split("."))[1] }}.${{ (version | split("."))[2] }}
 
@@ -9,19 +9,19 @@ recipe:
 
 source:
   - url: https://pypi.org/packages/source/p/pydantic-ai/pydantic_ai-${{ version }}.tar.gz
-    sha256: 1c8cbeac9bf82987eb3704f08b57f4981ea60898db15e92b12be8665639430e2
+    sha256: fb1eb742d154eef4f26cc6e7d45e6ecf87015658f9be1e95c64c79d614d7188a
     target_directory: pydantic-ai/
   - url: https://pypi.org/packages/source/p/pydantic-ai-slim/pydantic_ai_slim-${{ version }}.tar.gz
-    sha256: be9bc7c12e41fdd7c80e3f2fe97de7a6c808c6d9e8bb4550635f933d1e80a878
+    sha256: 1ac106db75a500866026c955f901ea35bf7991dedb3b19b2569ea52f87afa45a
     target_directory: pydantic-ai-slim/
   - url: https://pypi.org/packages/source/p/pydantic-graph/pydantic_graph-${{ version }}.tar.gz
-    sha256: 6da1233719e07bb2c37f522a3602cc5524d6c7f88d9b4e451b769ece475a8204
+    sha256: 0c1fa816466010dd34088fcc3cb9196b57ee4b4ce30812acf70a189a82eeb316
     target_directory: pydantic-graph/
   - url: https://pypi.org/packages/source/p/pydantic-evals/pydantic_evals-${{ version }}.tar.gz
-    sha256: cc36a1516965fc6c183f3c392b4a08934eac3d641187cf185af0304ab010f6de
+    sha256: d68716f0afa376ca2377580b2402ad1624d8e8bfb85f5e77063c9a1d931f6432
     target_directory: pydantic-evals/
   - url: https://pypi.org/packages/source/p/pydantic-ai-harness/pydantic_ai_harness-${{ harness_version }}.tar.gz
-    sha256: e13acbb58d58815fcc78e3745f8864f703780e20a6428ef02026451ab4577944
+    sha256: bcb628d0c54148dcdb9090bac24b8b1e54722018026d005d97651ffe6bac29f2
     target_directory: pydantic-ai-harness/
 
 build:
@@ -86,10 +86,10 @@ outputs:
         - pydantic-graph =${{ version }}
         - opentelemetry-api >=1.28.0
         - typing-inspection >=0.4.0
-        - genai-prices >=0.2.4
+        - genai-prices >=0.4.0
         - truststore >=0.10.5
       run_constraints:
-        - google-genai >=2.34.0,<3
+        - google-genai >=2.34.0,<4
 
     tests:
       - python:
