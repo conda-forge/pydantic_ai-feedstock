@@ -1,5 +1,5 @@
 context:
-  version: "2.83.0"
+  version: "2.84.0"
   # pydantic-ai-harness is versioned 0.<minor>.<patch> of pydantic-ai
   harness_version: 0.${{ (version | split("."))[1] }}.${{ (version | split("."))[2] }}
 
@@ -9,19 +9,19 @@ recipe:
 
 source:
   - url: https://pypi.org/packages/source/p/pydantic-ai/pydantic_ai-${{ version }}.tar.gz
-    sha256: fb1eb742d154eef4f26cc6e7d45e6ecf87015658f9be1e95c64c79d614d7188a
+    sha256: e853948352b76f4dae30b8a2f1c2ca94cf9d9a229069ad2322b92f5fb5fe1fe3
     target_directory: pydantic-ai/
   - url: https://pypi.org/packages/source/p/pydantic-ai-slim/pydantic_ai_slim-${{ version }}.tar.gz
-    sha256: 1ac106db75a500866026c955f901ea35bf7991dedb3b19b2569ea52f87afa45a
+    sha256: 4207244c0dd502b7119f932ce43035ce1b2dffbdf613f1332385fe74410ae8a7
     target_directory: pydantic-ai-slim/
   - url: https://pypi.org/packages/source/p/pydantic-graph/pydantic_graph-${{ version }}.tar.gz
-    sha256: 0c1fa816466010dd34088fcc3cb9196b57ee4b4ce30812acf70a189a82eeb316
+    sha256: e4d833c4206e65aa948062d3ea739d22dd7002394133582c2fb24e1f928d02ca
     target_directory: pydantic-graph/
   - url: https://pypi.org/packages/source/p/pydantic-evals/pydantic_evals-${{ version }}.tar.gz
-    sha256: d68716f0afa376ca2377580b2402ad1624d8e8bfb85f5e77063c9a1d931f6432
+    sha256: f98df2644f6bc1e39a23f8c6ebda9ba01285582472e239abaa62684e277847c3
     target_directory: pydantic-evals/
-  - url: https://pypi.org/packages/source/p/pydantic-ai-harness/pydantic_ai_harness-${{ harness_version }}.tar.gz
-    sha256: bcb628d0c54148dcdb9090bac24b8b1e54722018026d005d97651ffe6bac29f2
+  - url: https://files.pythonhosted.org/packages/2f/83/3f3efda64463a4df1dd37a55932830248902ab10a3a12e6d78459390d7f1/pydantic_ai-${{ version }}.tar.gz
+    sha256: e853948352b76f4dae30b8a2f1c2ca94cf9d9a229069ad2322b92f5fb5fe1fe3
     target_directory: pydantic-ai-harness/
 
 build:
