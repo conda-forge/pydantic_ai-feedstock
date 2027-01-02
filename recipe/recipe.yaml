@@ -216,4 +216,5 @@ about:
 extra:
   feedstock-name: pydantic-ai
   recipe-maintainers:
+    - jbsilva
     - moritzwilksch
